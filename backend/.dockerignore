@@ -1,0 +1,10 @@
+.venv/
+venv/
+.idea/
+.mysql-data/
+__pycache__/
+*.pyc
+.env
+*.log
+*.sqlite3
+docs/

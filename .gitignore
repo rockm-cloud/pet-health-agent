@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Г▌╞Е╒┐Д╦▌Е╞├И▓╔
+.env
+*.local.env
+*.pem
+*.key
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Ф°╛Е°╟Ф∙╟Ф█╝Е╨⌠Д╦▌Ф≈╔Е©≈
+.mysql-data/
+*.sqlite3
+*.sql
+*.log
+
+# ГЁ╩Г╩÷
+.DS_Store
+Thumbs.db
+
+# Ф·└Е╩╨Д╨╖Г┴╘
+dist/
+build/
+node_modules/
+*.zip
+
+# ╠╬╣ь╦╢елнд╣╣ё╛╡╩╧╚©╙
+docs/
